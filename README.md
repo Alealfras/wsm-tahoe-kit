@@ -142,6 +142,12 @@ Instala y configura:
 
 ---
 
+## ¿Y en Linux?
+
+`HemantKArya/WSM` es solo para Windows, pero en Linux puedes usar **[steelbrain/reims-vgpu](https://github.com/steelbrain/reims-vgpu)** de forma nativa con KVM/QEMU (y reutilizar los scripts de optimización, Oh My Zsh, VS Code y contraseña por SSH). Mira la guía en [linux/README.md](linux/README.md).
+
+---
+
 ## Créditos
 
 - [HemantKArya/WSM](https://github.com/HemantKArya/WSM) y sus PRs abiertos: **#4** (`Installer Progress`), **#9** (`METAL_ERROR_MODE=5`, `REIMS_VGPU_LOG=warn`, fixes de build), **#14** (desactivar overlays implícitos de Vulkan).
