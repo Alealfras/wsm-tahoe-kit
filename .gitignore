@@ -1,0 +1,24 @@
+# Binarios, imagenes y archivos grandes (no subir nunca a GitHub)
+*.iso
+*.dmg
+*.qcow2
+*.img
+*.fd
+*.zip
+*.tar.gz
+*.log
+SHA256SUMS
+_wsm-setup/
+wsm-setup/
+
+# Claves, credenciales y archivos de entorno
+*.key
+*.pem
+id_ed25519*
+.env
+kcpassword
+
+# Temporales de Windows / macOS
+Thumbs.db
+.DS_Store
+Desktop.ini
