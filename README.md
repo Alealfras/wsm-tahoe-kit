@@ -4,17 +4,24 @@ Kit de instalación, parches y scripts de optimización para ejecutar **macOS Ta
 
 > **Nota legal:** este repositorio **no** incluye binarios de Apple, imágenes ISO ni `wsm-setup.zip`. Debes aportar tu propia imagen legal de macOS Tahoe 26.3; los scripts descargan WSM directamente desde las releases oficiales de GitHub.
 
+> Es importante que se apliquen las optimizaciones que se proponen en el repositorio porque en mi caso mejora bastante la experiencia. Salu2.
+
 ---
 
 ## Requisitos
 
-- **Windows 11** (x86-64, AMD o Intel)
-- **Virtual Machine Platform** y **Windows Hypervisor Platform** activados en Windows
-- **16 GB de RAM** recomendados (32 GB si quieres asignar 8 GB a la VM)
-- **~40 GB+ de espacio libre** en disco
-- GPU compatible con **Vulkan** (probado en NVIDIA GeForce RTX 4060 Ti)
-- Tu propia ISO de **macOS Tahoe 26.3**
+Que quede clara una cosa, esta es una VM que instala Tahoe x86_64, NO ARM. x86 tiene los días contados en MacOS, siendo Tahoe la última versión compatible con esta arquitectura. Golden Gate **NO ESTÁ SOPORTADO**. Una cosa que me he dado cuenta es que homebrew (el instalador de paquetes que se instala por excelencia en las terminales de MacOS) funciona pocho, pocho, pero pocho, POCHO. Se dan alternativas a esta (busca en Google).
 
+Este fork adaptado con ayuda de Helium lo he probado con las siguientes características:
+- **CPU**: Ryzen 7 5700X
+- **RAM**: 32GB DDR4 3200MHZ
+- **GPU**: Nvidia Ada Lovelace (es la 4060ti de 16GB)
+- **Requisitos de almacenamiento**: Mientras no lo pongas en una SD tira palante. Que sea SSD a poder ser.
+- **Sistema Operativo**: Windows 11. Linux tiene un caso diferente. Míralo si quieres en la carpeta linux.
+
+  <img width="736" height="726" alt="image" src="https://github.com/user-attachments/assets/680b05a9-0bf7-4a70-b3d5-ebf1d504b49e" />
+
+De aquí para bajo son las instrucciones que me ha dado la IA (lo he visto eh, no escupo sin saber)
 ---
 
 ## Guía paso a paso
